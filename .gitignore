@@ -1,0 +1,60 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+*.pyo
+*.pyd
+
+# UV / virtualenv
+.venv/
+venv/
+env/
+.env
+*.env
+
+# Données (ne pas versionner les images volumineuses)
+donnees/brutes/
+donnees/nettoyees/
+donnees/traitees/
+donnees/rejetees/
+donnees/journaux/
+
+# Conserver la structure de dossiers avec gitkeep
+!donnees/brutes/.gitkeep
+!donnees/nettoyees/.gitkeep
+!donnees/traitees/.gitkeep
+!donnees/rejetees/.gitkeep
+!donnees/journaux/.gitkeep
+
+# Rapports générés (trop volumineux pour git)
+rapports/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V4
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Tests
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Logs
+*.log

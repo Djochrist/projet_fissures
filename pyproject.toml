@@ -1,0 +1,36 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "pipeline-fissures"
+version = "2.0.0"
+description = "Pipeline de préparation de dataset d'images de fissures pour annotation et segmentation d'instance (Mask R-CNN)"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [
+    { name = "Votre Nom", email = "votre@email.com" }
+]
+keywords = ["computer vision", "dataset", "fissures", "mask-rcnn", "segmentation", "annotation"]
+
+dependencies = [
+    "opencv-python-headless>=4.8.0",
+    "Pillow>=10.0.0",
+    "numpy>=1.24.0",
+    "matplotlib>=3.7.0",
+    "tqdm>=4.65.0",
+    "pandas>=2.0.0",
+]
+
+[project.scripts]
+pipeline-fissures = "source.principal:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["source"]
+
+[dependency-groups]
+dev = [
+    "pytest>=7.4.0",
+    "pytest-cov>=4.1.0",
+]
